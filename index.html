@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tlahtocan | Desarrollo Mexicano de Clase Mundial</title>
+    <meta
+      name="description"
+      content="Tlahtocan es una empresa emergente de desarrollo de software en México especializada en aplicaciones web, fintech, domótica y gestión de riego."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="bg-glow top-right"></div>
+    <div class="bg-glow bottom-left"></div>
+
+    <nav>
+      <div class="logo">
+        <!-- Assuming logo.png is the provided image -->
+        <img src="img/logo.png" alt="Tlahtocan Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+        <div style="display: flex; align-items: center;">
+            <a href="#contacto" class="btn-cta">Hablemos</a>
+            <div class="theme-switch-wrapper">
+                <span class="mode-icon">🌙</span>
+                <label class="theme-switch" for="checkbox">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider"></div>
+                </label>
+                <span class="mode-icon">☀️</span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="img/853919-hd_1920_1080_25fps.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Desarrollo Mexicano<br>con Raíz Tecnológica</h1>
+            <p>En Tlahtocan transformamos el futuro a través de código sólido y adaptable. Desde finanzas hasta la automatización del campo.</p>
+            <div class="hero-btns">
+                <a href="#servicios" class="btn-cta">Ver servicios</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="servicios">
+      <div class="section-title">
+        <h2>Nuestros Servicios</h2>
+        <p>
+          Soluciones tecnológicas diseñadas para evolucionar con tu industria.
+        </p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>Desarrollo Web</h3>
+          <p>
+            Aplicaciones robustas, escalables y optimizadas para la mejor
+            experiencia de usuario.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Sistemas Financieros</h3>
+          <p>
+            Seguridad y eficiencia en gestión de activos, pagos y análisis de
+            datos financieros.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Domótica Avanzada</h3>
+          <p>
+            Convertimos espacios en entornos inteligentes centrados en el
+            confort y ahorro energético.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Gestión de Riego</h3>
+          <p>
+            Automatización inteligente para el campo mexicano mediante sensores
+            y control remoto.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros">
+      <div class="section-title">
+        <h2>Diferenciación Tlahtocan</h2>
+        <p>Pequeños en tamaño, grandes en agilidad.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>Agilidad Extrema</h3>
+          <p>
+            Somos un equipo de menos de 10 especialistas capaces de pivotar y
+            adaptarse a los cambios del mercado en tiempo récord.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Orgullo Mexicano</h3>
+          <p>
+            Tecnología hecha en casa con estándares globales, entendiendo los
+            desafíos locales únicos.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <div class="section-title">
+        <h2>Casos de Estudio</h2>
+        <p>Explora cómo hemos ayudado a dar vida a ideas innovadoras.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="project-img" style="background-image: url('cs-fintech.jpg');"></div>
+          <h3>AztecaPay</h3>
+          <p>
+            Plataforma fintech que simplifica las transferencias locales para
+            PyMEs mexicanas.
+          </p>
+        </div>
+        <div class="card">
+          <div class="project-img" style="background-image: url('cs-domotics.jpg');"></div>
+          <h3>DomoSense</h3>
+          <p>
+            Ecosistema de control residencial implementado en desarrollos de
+            lujo en la Riviera Maya.
+          </p>
+        </div>
+        <div class="card">
+          <div class="project-img" style="background-image: url('cs-irrigation.jpg');"></div>
+          <h3>AgroFlow</h3>
+          <p>
+            Sistema de gestión de riego automatizado que redujo el consumo de
+            agua en un 30%.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+        <div class="section-title">
+            <h2>Hablemos de tu próximo proyecto</h2>
+            <p>Estamos listos para escucharte y empezar a construir soluciones a tu medida.</p>
+        </div>
+        <div class="contact-container">
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" placeholder="Tu nombre completo" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Asunto</label>
+                    <input type="text" id="subject" name="subject" placeholder="¿En qué podemos ayudarte?">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Cuéntanos más sobre tu idea..." required></textarea>
+                </div>
+                <button type="submit" class="btn-cta" style="width: 100%; border: none; margin-top: 1rem;">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="img/logo.png" alt="Tomin-ki Logo">
+                    
+                </div>
+                <p>La solución completa para gestionar tus finanzas personales, familiares y de pequeños negocios.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <span>C. Leona Vicario No. 1232-Int. 204, Real de los Arcos, 52154 Metepec, Méx.</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>📞</span>
+                        <span>722 1234 567</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>✉️</span>
+                        <span>contacto@tlatocan.software</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Soporte</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Centro de Ayuda</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#">Tutoriales</a></li>
+                    <li><a href="#">Estado del servicio</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Ayuda</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Aviso de Privacidad</a></li>
+                    <li><a href="#">Política de Cookies</a></li>
+                    <li><a href="#">Política de Seguridad</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tomin-ki. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook">FB</a>
+                <a href="#" aria-label="X">X</a>
+            </div>
+        </div>
+    </footer>
+      <script>
+        const toggleSwitch = document.querySelector('.theme-switch input[type="checkbox"]');
+        
+        // Load saved theme
+        const savedTheme = localStorage.getItem('theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+        
+        if (savedTheme === 'light') {
+            toggleSwitch.checked = true;
+        }
+
+        toggleSwitch.addEventListener('change', (e) => {
+            if (e.target.checked) {
+                document.documentElement.setAttribute('data-theme', 'light');
+                localStorage.setItem('theme', 'light');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                localStorage.setItem('theme', 'dark');
+            }    
+        });
+    </script>
+</body>
+</html>
